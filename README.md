@@ -67,4 +67,4 @@ This project strengthened my practical skills in data analysis, SQL querying, da
 
 ## Dashboard Preview
 
-![Customer Churn Dashboard](customer-churn-dashboard.png)
+![Customer Churn Dashboard](customer%20churn%20dashboard.png)
