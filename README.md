@@ -55,6 +55,8 @@ Based on the analysis, the following actions are recommended:
 
 5. **Promote Additional Services:** Encourage customers to adopt services such as online security and technical support through relevant packages and promotions.
 
+## Dashboard Preview
+
 ## Conclusion
 
 This project provided insights into customer churn patterns and the factors associated with customer retention.
@@ -62,3 +64,7 @@ This project provided insights into customer churn patterns and the factors asso
 Through SQL analysis and Excel visualizations, I identified important areas where the business could focus its customer retention efforts.
 
 This project strengthened my practical skills in data analysis, SQL querying, data visualization and communicating business insights.
+
+## Dashboard Preview
+
+![Customer Churn Dashboard](customer-churn-dashboard.png)
